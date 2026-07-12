@@ -280,6 +280,14 @@ Create credentials for:
 - Hunter.io
 - Slack
 
+## Hunter.io Setup
+
+1. Create a Hunter.io account.
+2. Generate an API key.
+3. Open the **Company Enrichment** HTTP Request node.
+4. Replace:
+YOUR_HUNTER_API_KEY
+with your own Hunter API key.
 ---
 
 # ⚙ Environment Variables
