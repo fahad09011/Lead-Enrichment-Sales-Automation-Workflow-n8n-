@@ -146,21 +146,9 @@ lead-enrichment-automation/
 │
 ├── README.md
 ├── LICENSE
-│
-├── workflow/
-│   └── Lead-Enrichment.json
-│
-│
-├── assets/
-│   ├── workflow.png
-│   ├── pdf-report.png
-│   ├── slack-message.png
-│   ├── calendar-event.png
-│   └── email.png
-│
+│── Lead-Enrichment.json
 └── sample-data/
-    ├── sample-form.json
-    └── sample-output.json
+    └── sample_data_lead_enrichment.json
 ```
 
 ---
